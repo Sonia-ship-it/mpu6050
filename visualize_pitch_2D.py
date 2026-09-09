@@ -3,6 +3,8 @@ import matplotlib.pyplot as plt
 import matplotlib.animation as animation
 from collections import deque
 
+import utils.transport
+import utils.session
 PORT = 'COM11'
 BAUD = 115200
 ser = serial.Serial(PORT, BAUD, timeout=1)
